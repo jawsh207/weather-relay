@@ -1,0 +1,10 @@
+# Cloudflare Worker settings. Cloudflare deploys this repository on every push to main.
+# The AirNow key is a secret named AIRNOW_API_KEY, set in the Worker's Settings, never here.
+name = "weather-relay"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+workers_dev = true
+
+# Keep no request logs.
+[observability]
+enabled = false
